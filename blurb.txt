@@ -1,1 +1,1 @@
-Menu bar app showing Bitcoin price and block time
+Bitcoin price and block height in the Mac menu bar

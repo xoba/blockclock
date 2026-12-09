@@ -1,0 +1,1 @@
+Blockclock shows Bitcoin’s price in US dollars and the latest block height in the Mac menu bar. Two timers show how many minutes ago the block was mined and how many seconds have passed since the last refresh. The app requires a local btcd node at startup, then polls CoinGecko for prices and BlockCypher for block data.
